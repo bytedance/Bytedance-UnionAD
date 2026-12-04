@@ -8,7 +8,7 @@
 
 Pod::Spec.new do |s|
   s.name             = 'Ads-Global'
-  s.version          = '8.4.1.0'
+  s.version          = '8.5.0.5'
   s.summary          = 'Ads-Global is a SDK from Bytedance providing union AD service.'
   s.description      = <<-DESC
   Ads-Global provides ADs which include native、banner、RewardVideo、FullscreenVideo etc.
@@ -18,7 +18,7 @@ Pod::Spec.new do |s|
   s.author           = { 'bytedance' => 'xxxx@bytedance.com' }
 
   s.homepage         = 'https://github.com/bytedance/Bytedance-UnionAD.git'
-  s.source           = { :http => "https://sf16-fe-tos-sg.i18n-pglstatp.com/obj/pangle-sdk-static-va/8.4.1.0/SDK.zip", :sha256 => "2fe6871432afb4e230e93164699655126391025b57e5f2a1e698f223059083dc" }
+  s.source           = { :http => "https://sf16-fe-tos-sg.i18n-pglstatp.com/obj/pangle-sdk-static-va/8.5.0.5/SDK.zip", :sha256 => "82a58051163c15989b67d00b1c26740a36fffe4fb29b791dd2a637661cf1139c" }
   s.platform         = :ios, "13.0"
 
   base_version = s.version.to_s.split('-').first
